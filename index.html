@@ -79,6 +79,8 @@ section{padding-top:76px}
 .job{display:block;text-decoration:none;border:3px solid var(--ink);padding:22px 20px 20px;position:relative;background:#fff}
 .job .who{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--mute);line-height:1.7}
 .job h3{margin-top:8px;font-size:19px;font-weight:700;letter-spacing:.18em;line-height:1.5}
+.role{display:block;font-size:14px;letter-spacing:.08em;margin-top:2px}
+.req dd small + small{margin-top:2px}
 .job h3 small{font-family:var(--f-en);font-size:10px;letter-spacing:2px;color:var(--acc);display:block}
 .job p{margin-top:8px;font-size:13px;line-height:1.85}
 .job .go{display:inline-block;margin-top:12px;font-size:12px;font-weight:700;letter-spacing:2px;padding-bottom:4px;border-bottom:2px solid var(--acc)}
@@ -152,7 +154,7 @@ section{padding-top:76px}
 .req dl div{display:grid;grid-template-columns:76px minmax(0,1fr);gap:10px;padding:14px 0;border-bottom:1px solid var(--line)}
 .req dt{font-size:11.5px;font-weight:700;letter-spacing:.12em;line-height:1.9}
 .req dd{font-size:13.5px;line-height:1.85;min-width:0}
-.req dd .big{font-size:17px;font-weight:700;letter-spacing:.06em}
+.req dd .big{font-size:clamp(15px,4.2vw,17px);font-weight:700;letter-spacing:.06em}
 .req dd .ex{list-style:none;margin:0;padding:0}
 .req dd .ex li{padding:6px 0;border-bottom:1px dashed var(--line)}
 .req dd .ex li:last-child{border-bottom:0}
@@ -265,14 +267,14 @@ footer .copyr{margin-top:26px;text-align:center;color:var(--mute)}
   <div class="jobs">
     <a class="job" href="#req-instructor">
       <p class="who">人に教える仕事を、<wbr>長く続けたい方へ</p>
-      <h3><small>FULL-TIME STAFF</small>正社員<wbr><span style="font-size:14px;letter-spacing:.06em;white-space:nowrap">（ピラティスの<wbr>グループレッスン）</span></h3>
+      <h3><small>FULL-TIME STAFF</small>正社員<span class="role">ピラティスの<wbr>グループレッスン</span></h3>
       <p>マシンピラティスの<wbr>グループレッスンが<wbr>中心です。<wbr>ピラティスが<wbr>未経験でも、<wbr>パーソナルトレーナーなど<wbr>運動指導の<wbr>経験がある方を<wbr>歓迎します。</p>
       <p class="pay">月給 <b>30万〜35万円</b></p>
       <span class="go">募集要項を見る</span>
     </a>
     <a class="job" href="#req-contract">
       <p class="who">ほかのスタジオと<wbr>掛け持ちしたい方へ</p>
-      <h3><small>CONTRACT</small>業務委託<wbr><span style="font-size:14px;letter-spacing:.06em;white-space:nowrap">（ピラティスの<wbr>グループレッスン）</span></h3>
+      <h3><small>CONTRACT</small>業務委託<span class="role">ピラティスの<wbr>グループレッスン</span></h3>
       <p>レッスン1本ごとの<wbr>ご契約です。<wbr>担当するレッスンは、<wbr>ご都合に合わせて<wbr>相談して決めます。</p>
       <p class="pay">1レッスン <b>3,000円〜</b></p>
       <span class="go">募集要項を見る</span>
@@ -302,7 +304,7 @@ footer .copyr{margin-top:26px;text-align:center;color:var(--mute)}
     <h2 class="hd"><span>Support</span>ひとりで<wbr>抱えこまない。<br>いつでも、<wbr>相談できます。</h2>
     <p class="lead">迷ったときは、<wbr>その場で決めずに<wbr>上長へ<wbr>相談できる<wbr>体制です。</p>
     <div class="sup">
-      <div><h3>担当の<wbr>スーパーバイザーに、<wbr>いつでも</h3><p>グループレッスンの<wbr>プログラムや<wbr>資格制度は、<wbr>社内で<wbr>つくっています。<wbr>わからないことは、<wbr>担当の<wbr>スーパーバイザー（SV）に<wbr>いつでも<wbr>相談できます。</p></div>
+      <div><h3>担当の<wbr>スーパーバイザーに、<wbr>いつでも</h3><p>グループレッスンの<wbr>プログラムや<wbr>資格制度は、<wbr>社内で<wbr>つくっています。<wbr>わからないことは、<wbr>担当の<wbr><span style="white-space:nowrap">スーパーバイザー（SV）に</span><wbr>いつでも<wbr>相談できます。</p></div>
       <div><h3>毎月の<wbr>1on1で</h3><p>毎月、<wbr>担当の<wbr>マネージャーと<wbr>1on1を行い、<wbr>一緒に<wbr>目標を決めます。</p></div>
       <div><h3>結果よりも、<wbr>過程を</h3><p>結果だけでなく、<wbr>そこに向かう<wbr>過程を<wbr>大切にしています。</p></div>
     </div>
@@ -354,7 +356,7 @@ footer .copyr{margin-top:26px;text-align:center;color:var(--mute)}
     <div class="hdc"><div class="t"><span class="lab w">大変なところ</span><h3>レッスンのほかにも、<wbr>覚えることが多い</h3></div>
       <div class="b"><span class="lab b">私たちはこうしています</span><p>研修で、<wbr>ひとつずつ<wbr>順番に学びます。<wbr>ピラティスは<wbr>決まった<wbr>プログラムが<wbr>あるので、<wbr>レッスンの構成を<wbr>一から考える<wbr>必要は<wbr>ありません。</p></div></div>
     <div class="hdc"><div class="t"><span class="lab w">大変なところ（八王子店）</span><h3>少人数で<wbr>立ち上げている<wbr>店舗です</h3></div>
-      <div class="b"><span class="lab b">私たちはこうしています</span><p>研修の内容は<wbr>eラーニング<wbr><span style="white-space:nowrap">（全10コース）に</span><wbr>まとめてあり、<wbr>いつでも<wbr>見返せます。<wbr>毎月の面談で、<wbr>困りごとを<wbr>聞いています。</p></div></div>
+      <div class="b"><span class="lab b">私たちはこうしています</span><p>研修の内容は<wbr>eラーニングの<wbr>全10コースに<wbr>まとめてあり、<wbr>いつでも<wbr>見返せます。<wbr>毎月の面談で、<wbr>困りごとを<wbr>聞いています。</p></div></div>
     <div class="hdc"><div class="t"><span class="lab w">大変なところ</span><h3>シフト制で、<wbr>年間休日は<wbr>112日です</h3></div>
       <div class="b"><span class="lab b">私たちはこうしています</span><p>有給休暇と<wbr>年末年始休暇が<wbr>あります。<wbr>残業代は、<wbr>働いた分を<wbr>全額お支払いします。</p></div></div>
   </div>
@@ -375,29 +377,29 @@ footer .copyr{margin-top:26px;text-align:center;color:var(--mute)}
 <!-- 11 募集要項 -->
 <section class="in" id="requirements">
   <h2 class="hd"><span>Requirements</span>募集要項<small class="shop">Paw 八王子店</small></h2>
-  <p class="req-common">固定残業代は<wbr>含みません。<wbr>残業代は<wbr>働いた分を<wbr>全額<wbr>お支払いします。<wbr>（正社員）</p>
+  <p class="req-common">正社員は、<wbr>固定残業代を<wbr>含みません。<br>残業代は、<wbr>働いた分を<wbr>全額<wbr>お支払いします。</p>
 
   <div class="req" id="req-instructor">
-    <h3><small>FULL-TIME STAFF</small>正社員<wbr><span style="white-space:nowrap">（ピラティスの<wbr>グループレッスン）</span></h3>
+    <h3><small>FULL-TIME STAFF</small>正社員<span class="role">ピラティスの<wbr>グループレッスン</span></h3>
     <dl>
-      <div><dt>仕事内容</dt><dd>マシンピラティスの<wbr>グループレッスン<wbr>（定員5名）、<wbr>ジムエリアでの<wbr>運動のサポート。<wbr>あわせて、<wbr>受付・ご案内、<wbr>体験の対応、<wbr>入会のお手続き、<wbr>清掃とマシンの点検、<wbr><span style="white-space:nowrap">店舗からの発信</span><wbr><span style="white-space:nowrap">（SNS・掲示など）。</span></dd></div>
+      <div><dt>仕事内容</dt><dd>マシンピラティスの<wbr>グループレッスンと、<wbr>ジムエリアでの<wbr>運動のサポート。<br>あわせて、<wbr>受付・ご案内、<wbr>体験の対応、<wbr>入会のお手続き、<wbr>清掃とマシンの点検、<wbr>SNSや掲示での<wbr>店舗からの発信も<wbr>お願いします。<small>グループレッスンの<wbr>定員は5名です。</small></dd></div>
       <div><dt>応募資格</dt><dd>ピラティス未経験歓迎・<wbr>学歴不問・<wbr>経験者優遇<small>パーソナルトレーナーなど、<wbr>運動指導の<wbr>経験がある方を<wbr>歓迎します。<wbr>やる気のある方、<wbr>明るく元気な方を<wbr>歓迎します。</small></dd></div>
-      <div><dt>給与</dt><dd><span class="big">月給 300,000円〜350,000円</span><small>入社時は<wbr>月給300,000円から<wbr>（経験とスキルにより<wbr>決めます）。<wbr>上限は<wbr>手当を<wbr>含みます。</small></dd></div>
-      <div><dt>給与例</dt><dd><ul class="ex"><li><b>月給 300,000円</b><span>入社1年目｜グループレッスンを<wbr>担当</span></li><li><b>月給 320,000円</b><span>入社2〜3年目｜リーダーとして<wbr>新人を<wbr>育てる</span></li><li><b>月給 350,000円</b><span>店長として<wbr>店舗の<wbr>運営を担う</span></li></ul><small>このほかに、<wbr>賞与（年2回）が<wbr>あります。<wbr>金額は<wbr>一例で、<wbr>経験と評価により<wbr>決めます。</small></dd></div>
+      <div><dt>給与</dt><dd><span class="big">月給 <span style="white-space:nowrap">300,000円〜350,000円</span></span><small>入社時は<wbr>月給300,000円からで、<wbr>経験とスキルにより<wbr>決めます。<br>上限は<wbr>手当を<wbr>含みます。</small></dd></div>
+      <div><dt>給与例</dt><dd><ul class="ex"><li><b>月給 300,000円</b><span>入社1年目｜グループレッスンを<wbr>担当</span></li><li><b>月給 320,000円</b><span>入社2〜3年目｜リーダーとして<wbr>新人を<wbr>育てる</span></li><li><b>月給 350,000円</b><span>店長として<wbr>店舗の<wbr>運営を担う</span></li></ul><small>このほかに、<wbr>年2回の賞与が<wbr>あります。<br>金額は<wbr>一例で、<wbr>経験と評価により<wbr>決めます。</small></dd></div>
       <div><dt>賞与・昇給</dt><dd>賞与 年2回<small>会社の業績と<wbr>評価により<wbr>決めます。</small>昇給 年1回<small>評価により<wbr>決めます。</small></dd></div>
-      <div><dt>勤務時間</dt><dd>シフト制<wbr>（A〜Dの<wbr>4つの<wbr>勤務パターン）<small>1日8時間・<wbr>休憩60分</small></dd></div>
-      <div><dt>休日・休暇</dt><dd>年間休日112日<wbr>（シフト制）<br>有給休暇、<wbr>年末年始休暇</dd></div>
-      <div><dt>雇用形態</dt><dd>正社員<small>試用期間3か月<wbr>（期間中も<wbr>条件は同じ）</small></dd></div>
-      <div><dt>待遇</dt><dd>社会保険完備<wbr>（健康保険・厚生年金・<wbr>雇用保険・労災保険）、<wbr>通勤手当<wbr>（会社の規定による）、<wbr>家賃補助<wbr>（入社にあわせて<wbr>転居される方。<wbr><span style="white-space:nowrap">上限20,000円／月）</span>、<wbr>資格レベルの認定</dd></div>
+      <div><dt>勤務時間</dt><dd>A〜Dの<wbr>4つの勤務パターンによる<wbr>シフト制<small>1日8時間・<wbr>休憩60分</small></dd></div>
+      <div><dt>休日・休暇</dt><dd>年間休日112日・<wbr>シフト制<br>有給休暇、<wbr>年末年始休暇</dd></div>
+      <div><dt>雇用形態</dt><dd>正社員<small>試用期間は<wbr>3か月です。<wbr>期間中も<wbr>条件は同じです。</small></dd></div>
+      <div><dt>待遇</dt><dd>社会保険完備<small>健康保険・<wbr>厚生年金・<wbr>雇用保険・<wbr>労災保険</small>通勤手当<small>会社の規定により<wbr>お支払いします。</small>家賃補助<small>入社にあわせて<wbr>転居される方が<wbr>対象です。<wbr>上限は<wbr>月20,000円です。</small>資格レベルの認定</dd></div>
       <div><dt>勤務地</dt><dd><span style="white-space:nowrap">Paw 八王子店</span><small>転居をともなう<wbr>転勤は<wbr>ありません。</small></dd></div>
       <div><dt>受動喫煙<wbr>対策</dt><dd>屋内禁煙</dd></div>
     </dl>
   </div>
 
   <div class="req" id="req-contract">
-    <h3><small>CONTRACT</small>業務委託<wbr><span style="white-space:nowrap">（ピラティスの<wbr>グループレッスン）</span></h3>
+    <h3><small>CONTRACT</small>業務委託<span class="role">ピラティスの<wbr>グループレッスン</span></h3>
     <dl>
-      <div><dt>仕事内容</dt><dd>マシンピラティスの<wbr>グループレッスン<wbr>（定員5名）を、<wbr>1本ごとに<wbr>ご担当いただきます。<wbr>レッスンは<wbr>決まったプログラムで<wbr>行います。</dd></div>
+      <div><dt>仕事内容</dt><dd>マシンピラティスの<wbr>グループレッスンを、<wbr>1本ごとに<wbr>ご担当いただきます。<br>レッスンは<wbr>決まったプログラムで<wbr>行います。<small>グループレッスンの<wbr>定員は5名です。</small></dd></div>
       <div><dt>応募資格</dt><dd>ピラティスの<wbr>指導経験がある方</dd></div>
       <div><dt>報酬</dt><dd><span class="big">1レッスン 3,000円〜</span><small>研修については、<wbr>面接で<wbr>ご説明します。</small></dd></div>
       <div><dt>契約形態</dt><dd>業務委託<small>レッスン1本ごとの<wbr>ご契約です。<wbr>ほかのスタジオでの<wbr>活動も<wbr>続けられます。</small></dd></div>
